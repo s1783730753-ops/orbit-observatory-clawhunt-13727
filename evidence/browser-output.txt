@@ -1,0 +1,16 @@
+PASS HTTP clean launch 1440px {"time":"0.0000 yr","ticks":"0 步","period":"1.0000 yr","measured":"实测: 等待一圈","lang":"zh-CN","width":1425,"inner":1440,"canvas":907}
+PASS real mouse single-step {"time":"0.0002 yr","ticks":"1 步","period":"1.0000 yr","measured":"实测: 等待一圈","lang":"zh-CN","width":1425,"inner":1440,"canvas":907}
+PASS moderate ellipse preset and reset
+PASS high eccentricity preset resets {"time":"0.0000 yr","ticks":"0 步","period":"2.0239 yr","measured":"实测: 等待一圈","lang":"zh-CN","width":1425,"inner":1440,"canvas":907}
+PASS custom boundary controls pause/reset
+PASS real playback measured period at difficult corner {"time":"0.7000 yr","ticks":"2,867 步","period":"0.5857 yr","measured":"实测: 0.5857 yr","lang":"zh-CN","width":1425,"inner":1440,"canvas":907}
+PASS pause freezes exact time
+PASS bilingual state preserved
+PASS zoom and trail do not mutate physics
+PASS reset clears telemetry
+PASS mobile 320 responsive {"time":"0.0000 yr","ticks":"0 steps","period":"0.5857 yr","measured":"Measured: Awaiting full orbit","lang":"en","width":320,"inner":320,"canvas":260}
+PASS real keyboard Tab focus and Space activation
+PASS real touchscreen reset
+PASS file:// clean launch and real step
+PASS zero JS exceptions and external HTTP requests
+15/15 browser checks passed

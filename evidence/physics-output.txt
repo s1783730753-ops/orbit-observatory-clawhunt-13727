@@ -5,20 +5,20 @@
 {"name":"min high eccentricity","a":0.7,"e":0.65,"steps":2461,"expected_period_yr":0.5856620185738528,"measured_period_yr":0.585739555843333,"period_error_percent":0.013239251824634887,"energy_drift_max_percent":0.009126829154923556,"angular_momentum_drift_max_percent":4.113079108567962e-13,"position_residual_max_au":0.0012643716980856579,"circular_radius_error_max_percent":null}
 {"name":"max circle","a":2,"e":0,"steps":11647,"expected_period_yr":2.8284271247461903,"measured_period_yr":2.8284274020624944,"period_error_percent":0.00000980461195963822,"energy_drift_max_percent":3.887623674846622e-12,"angular_momentum_drift_max_percent":1.5593009696835807e-12,"position_residual_max_au":0.00000128736517566473,"circular_radius_error_max_percent":0.000014706857287549724}
 {"name":"max high eccentricity","a":2,"e":0.65,"steps":11647,"expected_period_yr":2.8284271247461903,"measured_period_yr":2.828443177332169,"period_error_percent":0.0005675446200558947,"energy_drift_max_percent":0.0003912920707033208,"angular_momentum_drift_max_percent":6.839631439704821e-13,"position_residual_max_au":0.0001548610784840206,"circular_radius_error_max_percent":null}
-✔ generated runtime input equals independent JSON exactly (2.474715ms)
-✔ initial periapsis coordinates and speed use independently calculated formula (0.48253ms)
-✔ Kepler solver satisfies E-e sin E=M and correct apsides (0.48291ms)
-✔ analytic and initial numerical energy agree with -mu/(2a) (0.24721ms)
-✔ fixed dt and identical step trajectory regardless of group sizes/playback rate (21.24782ms)
-✔ reset yields independent state, bounds and invalid-count rejected (1.520866ms)
-✔ full orbit: circle (10.770863ms)
-✔ full orbit: ellipse (12.954475ms)
-✔ full orbit: eccentric (7.784546ms)
-✔ full orbit: min circle (1.862663ms)
-✔ full orbit: min high eccentricity (3.147158ms)
-✔ full orbit: max circle (9.420707ms)
-✔ full orbit: max high eccentricity (8.606318ms)
-✔ long run remains finite with bounded trail and measured repeat crossings (8.847579ms)
+✔ generated runtime input equals independent JSON exactly (4.9921ms)
+✔ initial periapsis coordinates and speed use independently calculated formula (0.6839ms)
+✔ Kepler solver satisfies E-e sin E=M and correct apsides (0.4235ms)
+✔ analytic and initial numerical energy agree with -mu/(2a) (0.1612ms)
+✔ fixed dt and identical step trajectory regardless of group sizes/playback rate (30.0116ms)
+✔ reset yields independent state, bounds and invalid-count rejected (1.726ms)
+✔ full orbit: circle (11.8827ms)
+✔ full orbit: ellipse (24.4039ms)
+✔ full orbit: eccentric (13.9154ms)
+✔ full orbit: min circle (3.0029ms)
+✔ full orbit: min high eccentricity (6.2045ms)
+✔ full orbit: max circle (12.9637ms)
+✔ full orbit: max high eccentricity (24.9682ms)
+✔ long run remains finite with bounded trail and measured repeat crossings (15.053ms)
 ℹ tests 14
 ℹ suites 0
 ℹ pass 14
@@ -26,4 +26,4 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 270.120967
+ℹ duration_ms 354.3743
