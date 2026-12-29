@@ -1,0 +1,29 @@
+{"name":"circle","a":1,"e":0,"steps":4158,"expected_period_yr":1,"measured_period_yr":1.00000078436498,"period_error_percent":0.0000784364980077612,"energy_drift_max_percent":1.3826261606560998e-10,"angular_momentum_drift_max_percent":3.533949646070574e-13,"position_residual_max_au":0.00000514945584119781,"circular_radius_error_max_percent":0.00011765478331593471}
+{"name":"ellipse","a":1.25,"e":0.35,"steps":5786,"expected_period_yr":1.3975424859373686,"measured_period_yr":1.397544694573514,"period_error_percent":0.0001580371378710001,"energy_drift_max_percent":0.00009474411663697048,"angular_momentum_drift_max_percent":1.0392798439233579e-12,"position_residual_max_au":0.00001795599311222604,"circular_radius_error_max_percent":null}
+{"name":"eccentric","a":1.6,"e":0.65,"steps":8352,"expected_period_yr":2.023857702507763,"measured_period_yr":2.0238801367370076,"period_error_percent":0.0011084884681729157,"energy_drift_max_percent":0.0007642440495969372,"angular_momentum_drift_max_percent":5.588148768543655e-13,"position_residual_max_au":0.00024197213759774762,"circular_radius_error_max_percent":null}
+{"name":"min circle","a":0.7,"e":0,"steps":2461,"expected_period_yr":0.5856620185738528,"measured_period_yr":0.5856633578265673,"period_error_percent":0.0002286733085007454,"energy_drift_max_percent":1.176776487072971e-9,"angular_momentum_drift_max_percent":3.0411919590701073e-13,"position_residual_max_au":0.000010509076956709475,"circular_radius_error_max_percent":0.00034301636372572177}
+{"name":"min high eccentricity","a":0.7,"e":0.65,"steps":2461,"expected_period_yr":0.5856620185738528,"measured_period_yr":0.585739555843333,"period_error_percent":0.013239251824634887,"energy_drift_max_percent":0.009126829154923556,"angular_momentum_drift_max_percent":4.113079108567962e-13,"position_residual_max_au":0.0012643716980856579,"circular_radius_error_max_percent":null}
+{"name":"max circle","a":2,"e":0,"steps":11647,"expected_period_yr":2.8284271247461903,"measured_period_yr":2.8284274020624944,"period_error_percent":0.00000980461195963822,"energy_drift_max_percent":3.887623674846622e-12,"angular_momentum_drift_max_percent":1.5593009696835807e-12,"position_residual_max_au":0.00000128736517566473,"circular_radius_error_max_percent":0.000014706857287549724}
+{"name":"max high eccentricity","a":2,"e":0.65,"steps":11647,"expected_period_yr":2.8284271247461903,"measured_period_yr":2.828443177332169,"period_error_percent":0.0005675446200558947,"energy_drift_max_percent":0.0003912920707033208,"angular_momentum_drift_max_percent":6.839631439704821e-13,"position_residual_max_au":0.0001548610784840206,"circular_radius_error_max_percent":null}
+✔ generated runtime input equals independent JSON exactly (2.474715ms)
+✔ initial periapsis coordinates and speed use independently calculated formula (0.48253ms)
+✔ Kepler solver satisfies E-e sin E=M and correct apsides (0.48291ms)
+✔ analytic and initial numerical energy agree with -mu/(2a) (0.24721ms)
+✔ fixed dt and identical step trajectory regardless of group sizes/playback rate (21.24782ms)
+✔ reset yields independent state, bounds and invalid-count rejected (1.520866ms)
+✔ full orbit: circle (10.770863ms)
+✔ full orbit: ellipse (12.954475ms)
+✔ full orbit: eccentric (7.784546ms)
+✔ full orbit: min circle (1.862663ms)
+✔ full orbit: min high eccentricity (3.147158ms)
+✔ full orbit: max circle (9.420707ms)
+✔ full orbit: max high eccentricity (8.606318ms)
+✔ long run remains finite with bounded trail and measured repeat crossings (8.847579ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 270.120967
